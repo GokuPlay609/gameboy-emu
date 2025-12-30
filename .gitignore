@@ -1,0 +1,19 @@
+# Build artifacts
+/target/
+Cargo.lock
+
+# ROMs (copyrighted content)
+*.gb
+*.gbc
+*.gba
+/roms/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,21 @@
+[package]
+name = "gameboy-emu"
+version = "0.1.0"
+edition = "2021"
+authors = ["Bhavya"]
+description = "A cycle-accurate Game Boy (DMG) emulator"
+
+[dependencies]
+sdl2 = "0.36"
+cpal = "0.15"
+anyhow = "1.0"
+log = "0.4"
+env_logger = "0.11"
+bitflags = "2.4"
+
+[dev-dependencies]
+criterion = "0.5"
+
+[profile.release]
+opt-level = 3
+lto = true
